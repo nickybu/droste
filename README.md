@@ -1,11 +1,13 @@
 # DROSTE — beat-synced generative visuals
 
+**▶ Play it live: [nickybu.blog/droste](https://nickybu.blog/droste)**
+
 A zero-dependency, browser-based VJ tool. A WebGL2 shader renders endlessly
 self-similar patterns through the **Droste / Escher infinite-zoom map**, locked
 to a beat clock that you can type, tap, or let the microphone detect. Every
 creative parameter is a slider that can be **MIDI-learned** in two clicks.
 
-## Run it
+## Run it locally
 
 Needs to be served over HTTP (mic + MIDI require a secure context, and ES
 modules don't load from `file://`):
