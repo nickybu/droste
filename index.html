@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DROSTE — generative visuals</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="glcanvas"></canvas>
+
+<div id="topbar">
+  <div class="brand">DROSTE</div>
+
+  <div class="tb-group" id="clock-group">
+    <button id="tap-btn" title="Tap tempo (T)">TAP</button>
+    <button class="learn-chip" id="tap-learn" title="MIDI-learn tap">M</button>
+    <input id="bpm-input" type="number" min="40" max="240" step="0.1" value="124">
+    <span class="tb-label">BPM</span>
+    <div id="beat-dots"><i></i><i></i><i></i><i></i></div>
+    <button id="resync-btn" title="Restart bar on next frame">SYNC</button>
+  </div>
+
+  <div class="tb-group">
+    <button id="mic-btn" title="Beat-detect from microphone">MIC</button>
+    <label class="tb-check"><input type="checkbox" id="auto-bpm"> auto&nbsp;BPM</label>
+    <span id="mic-bpm" class="tb-label"></span>
+    <div id="audio-meter"><div id="audio-meter-fill"></div></div>
+  </div>
+
+  <div class="tb-group">
+    <span id="midi-status" class="tb-label">MIDI: —</span>
+  </div>
+
+  <div class="tb-group">
+    <select id="preset-select"></select>
+    <button id="preset-save" title="Save current settings as preset">SAVE</button>
+    <button id="preset-delete" title="Delete selected user preset">DEL</button>
+    <button id="preset-export" title="Copy preset JSON to clipboard">EXP</button>
+    <button id="preset-import" title="Paste preset JSON">IMP</button>
+  </div>
+
+  <div class="tb-group">
+    <button id="randomize-btn" title="Randomize the strong params (R)">RND</button>
+    <button id="fullscreen-btn" title="Fullscreen (F)">FS</button>
+    <button id="panel-btn" title="Show/hide controls (H)">UI</button>
+  </div>
+</div>
+
+<div id="panel"></div>
+
+<div id="toast"></div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
